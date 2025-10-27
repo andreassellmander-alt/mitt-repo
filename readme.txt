@@ -1,1 +1,1 @@
-"Mitt f”rsta Git-projekt" 
+Mitt första Git-projekt
