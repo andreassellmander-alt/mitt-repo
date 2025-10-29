@@ -1,2 +1,1 @@
-Mitt första Git-projekt
-Ny Rad
+Mitt fÃ¶rsta Git-projekt
